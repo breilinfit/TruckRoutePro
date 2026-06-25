@@ -1,0 +1,12 @@
+{
+  "short_name": "TruckRoute Pro",
+  "name": "TruckRoute Pro - 5 Ejes Dry Van",
+  "description": "App para camioneros: rutas, peajes, diésel, estaciones y pesas DOT",
+  "icons": [
+    { "src": "favicon.ico", "sizes": "64x64", "type": "image/x-icon" }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0a0f1e",
+  "background_color": "#0a0f1e"
+}
